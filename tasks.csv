@@ -1,0 +1,21 @@
+Task_ID,Task_Name,Owner,Department,Priority,Status,Start_Date,Due_Date,Completion_Date,Progress_Percent,Notes
+T-001,Prepare weekly sales report,Aarav,Operations,High,Completed,2026-11-16,2026-11-20,2026-11-19,100,Report shared with the team
+T-002,Update customer database,Diya,Support,Medium,In Progress,2026-12-01,2026-12-11,,65,Verify duplicate customer records
+T-003,Review pending invoices,Rohan,Finance,High,Blocked,2026-11-30,2026-12-05,,40,Waiting for vendor confirmation
+T-004,Create monthly performance summary,Meera,Operations,High,In Progress,2026-12-02,2026-12-12,,75,Collect department-level metrics
+T-005,Audit inventory records,Kabir,Warehouse,Medium,Completed,2026-11-17,2026-11-24,2026-11-23,100,Stock records reconciled
+T-006,Schedule team review meeting,Diya,Support,Low,Completed,2026-11-23,2026-11-25,2026-11-25,100,Meeting notes saved
+T-007,Resolve priority support tickets,Aarav,Support,Critical,In Progress,2026-12-04,2026-12-10,,80,Focus on high-impact tickets
+T-008,Refresh supplier contact list,Kabir,Procurement,Low,Not Started,2026-12-08,2026-12-16,,0,Confirm active supplier details
+T-009,Prepare expense reconciliation,Rohan,Finance,High,Completed,2026-11-24,2026-12-01,2026-11-30,100,Reconciliation completed
+T-010,Review delivery delays,Meera,Logistics,High,In Progress,2026-12-03,2026-12-14,,55,Check delayed shipment reasons
+T-011,Update standard operating procedure,Aarav,Operations,Medium,Not Started,2026-12-07,2026-12-18,,0,Document weekly reporting process
+T-012,Verify warehouse stock levels,Kabir,Warehouse,Critical,In Progress,2026-12-05,2026-12-09,,90,Physical count in progress
+T-013,Prepare vendor payment schedule,Rohan,Finance,Medium,Completed,2026-12-01,2026-12-04,2026-12-03,100,Schedule approved
+T-014,Analyze customer feedback,Diya,Support,Medium,Not Started,2026-12-09,2026-12-19,,0,Group feedback by issue type
+T-015,Coordinate dispatch planning,Meera,Logistics,High,Blocked,2026-11-27,2026-12-03,,35,Awaiting updated vehicle availability
+T-016,Review purchase requests,Kabir,Procurement,Medium,Completed,2026-11-30,2026-12-05,2026-12-05,100,Requests reviewed
+T-017,Prepare operations meeting agenda,Aarav,Operations,Low,Completed,2026-12-02,2026-12-08,2026-12-08,100,Agenda circulated
+T-018,Track project milestones,Meera,Operations,High,In Progress,2026-12-08,2026-12-17,,25,Update milestone owners
+T-019,Close resolved service requests,Diya,Support,Medium,Not Started,2026-12-06,2026-12-15,,0,Confirm resolution with requesters
+T-020,Review monthly logistics costs,Rohan,Finance,High,In Progress,2026-12-07,2026-12-20,,30,Compare actual and planned costs
